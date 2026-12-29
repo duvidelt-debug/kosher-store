@@ -1,8 +1,8 @@
 {
-  "storeVersionCode": 7,
-  "storeVersionName": "1.5.1",
+  "storeVersionCode": 9,
+  "storeVersionName": "1.6.0",
   "storeApkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/KosherStore.apk",
-  "sha256": "2ff94b8b1d9ca6b2489a92b15203ecaa34a20dc3c2259740586eddce68bdd140",
+  "sha256": "9c06232acdfb8b747e288cf7a53ddb322207863814b2061b7d2fc6cdd2624ef6",
   "enforcementEnabled": true,
   "protectedPackages": ["app.kosherstore", "com.google.android.gms", "com.google.android.ims", "com.android.dialer", "com.google.android.gsf", "com.google.android.gsf.login", "com.google.android.apps.messaging", "com.google.android.webview", "com.android.webview", "com.google.android.trichromelibrary", "com.topjohnwu.magisk", "io.github.huskydg.magisk"],
   "apps": [
