@@ -1,0 +1,17 @@
+{
+  "storeVersionCode": 3,
+  "storeVersionName": "1.2.0",
+  "storeApkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/KosherStore.apk",
+  "sha256": "0e188e07d109e8bb7c686697b7b839910e05c384d713c1cb4be03f3e70dc7b07",
+  "enforcementEnabled": true,
+  "protectedPackages": ["app.kosherstore", "com.google.android.gms", "com.google.android.ims", "com.android.dialer", "com.google.android.gsf", "com.google.android.gsf.login", "com.google.android.apps.messaging", "com.google.android.webview", "com.android.webview", "com.google.android.trichromelibrary", "com.topjohnwu.magisk", "io.github.huskydg.magisk"],
+  "apps": [
+    {"packageName": "fm.jewishmusic.application", "displayName": "Zing"},
+    {"packageName": "app.tfs.prod", "displayName": "24Six"},
+    {"packageName": "tfilon.tfilon", "displayName": "Tfilon"},
+    {"packageName": "org.sefaria.sefaria", "displayName": "Sefaria"},
+    {"packageName": "com.google.android.inputmethod.latin", "displayName": "Gboard"},
+    {"packageName": "com.waze", "displayName": "Waze"},
+    {"packageName": "com.lionscribe.elist", "displayName": "Smartlist"}
+  ]
+}
