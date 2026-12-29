@@ -1,20 +1,73 @@
 {
-  "storeVersionCode": 10,
-  "storeVersionName": "1.6.1",
-  "storeApkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/KosherStore.apk",
-  "sha256": "3d6c412055446bbcd7fa9b99a86be35764280637d507e4ac73b62339a9bc0902",
+  "storeVersionCode": 11,
+  "storeVersionName": "1.6.2",
+  "storeApkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/releases/KosherStore-1.6.2-11.apk?v=11",
+  "sha256": "bc520cfe6ff49b9cab8f2061e5997710b7fa3a04c88793375698cd403c7b4b17",
   "enforcementEnabled": true,
-  "protectedPackages": ["app.kosherstore", "com.google.android.gms", "com.google.android.ims", "com.android.dialer", "com.google.android.gsf", "com.google.android.gsf.login", "com.google.android.apps.messaging", "com.google.android.webview", "com.android.webview", "com.google.android.trichromelibrary", "com.topjohnwu.magisk", "io.github.huskydg.magisk"],
+  "protectedPackages": [
+    "app.kosherstore",
+    "com.google.android.gms",
+    "com.google.android.ims",
+    "com.android.dialer",
+    "com.google.android.gsf",
+    "com.google.android.gsf.login",
+    "com.google.android.apps.messaging",
+    "com.google.android.webview",
+    "com.android.webview",
+    "com.google.android.trichromelibrary",
+    "com.topjohnwu.magisk",
+    "io.github.huskydg.magisk"
+  ],
   "apps": [
-    {"packageName": "fm.jewishmusic.application", "displayName": "Zing", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/fm.jewishmusic.application.png"},
-    {"packageName": "app.tfs.prod", "displayName": "24Six", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/app.tfs.prod.png"},
-    {"packageName": "tfilon.tfilon", "displayName": "Tfilon", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/tfilon.tfilon.png"},
-    {"packageName": "org.sefaria.sefaria", "displayName": "Sefaria", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/org.sefaria.sefaria.png"},
-    {"packageName": "com.google.android.inputmethod.latin", "displayName": "Gboard", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.inputmethod.latin.png"},
-    {"packageName": "com.waze", "displayName": "Waze", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.waze.png"},
-    {"packageName": "com.lionscribe.elist", "displayName": "Smartlist", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.lionscribe.elist.png"},
-    {"packageName": "com.google.android.apps.tachyon", "displayName": "Google Meet", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.apps.tachyon.png"},
-    {"packageName": "com.google.android.apps.googlevoice", "displayName": "Google Voice", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.apps.googlevoice.png"},
-    {"packageName": "com.google.android.gm", "displayName": "Gmail", "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.gm.png"}
+    {
+      "packageName": "fm.jewishmusic.application",
+      "displayName": "Zing",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/fm.jewishmusic.application.png"
+    },
+    {
+      "packageName": "app.tfs.prod",
+      "displayName": "24Six",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/app.tfs.prod.png"
+    },
+    {
+      "packageName": "tfilon.tfilon",
+      "displayName": "Tfilon",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/tfilon.tfilon.png"
+    },
+    {
+      "packageName": "org.sefaria.sefaria",
+      "displayName": "Sefaria",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/org.sefaria.sefaria.png"
+    },
+    {
+      "packageName": "com.google.android.inputmethod.latin",
+      "displayName": "Gboard",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.inputmethod.latin.png"
+    },
+    {
+      "packageName": "com.waze",
+      "displayName": "Waze",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.waze.png"
+    },
+    {
+      "packageName": "com.lionscribe.elist",
+      "displayName": "Smartlist",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.lionscribe.elist.png"
+    },
+    {
+      "packageName": "com.google.android.apps.tachyon",
+      "displayName": "Google Meet",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.apps.tachyon.png"
+    },
+    {
+      "packageName": "com.google.android.apps.googlevoice",
+      "displayName": "Google Voice",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.apps.googlevoice.png"
+    },
+    {
+      "packageName": "com.google.android.gm",
+      "displayName": "Gmail",
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.gm.png"
+    }
   ]
 }
