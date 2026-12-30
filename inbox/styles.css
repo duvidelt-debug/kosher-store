@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: sans-serif; background: #f7f1de; color: #1a1a1a; }
+.hidden { display: none !important; }
+.login { max-width: 360px; margin: 12vh auto; display: grid; gap: 8px; padding: 16px; }
+input, button { font-size: 16px; padding: 10px; }
+.error { color: #a40000; }
+.app { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+aside { border-right: 1px solid #ccc; background: #fff; }
+.aside-head, .thread-head, .composer, .reassign { display: flex; gap: 8px; padding: 10px; align-items: center; }
+.phone { padding: 12px; border-bottom: 1px solid #eee; cursor: pointer; }
+.phone.active { background: #fff3c4; }
+.phone small { display: block; color: #555; }
+.thread { height: calc(100vh - 170px); overflow: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.bubble { max-width: 80%; padding: 8px 10px; border-radius: 12px; background: #fff; }
+.bubble.admin { align-self: flex-end; background: #dcecff; }
+.bubble.phone { align-self: flex-start; }
+.bubble img, .bubble audio { max-width: 100%; display: block; margin-top: 6px; }
+.composer input[type=text] { flex: 1; }
+.tabs { display: flex; gap: 8px; padding: 8px; }
+.commands { padding: 16px; display: grid; gap: 8px; }
+.commands textarea { min-height: 80px; font-family: monospace; }
+.cmd-row { background: #fff; padding: 8px; margin-bottom: 8px; }
+@media (max-width: 720px) {
+  .app { grid-template-columns: 1fr; }
+  aside { max-height: 34vh; overflow: auto; }
+  .thread { height: 42vh; }
+}

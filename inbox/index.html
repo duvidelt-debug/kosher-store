@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kosher Store Support</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="login" class="login">
+    <h1>Support inbox</h1>
+    <input id="email" type="email" placeholder="Email" />
+    <input id="password" type="password" placeholder="Password" />
+    <button id="loginBtn">Sign in</button>
+    <p id="loginError" class="error"></p>
+  </div>
+
+  <div id="app" class="app hidden">
+    <aside>
+      <div class="aside-head">
+        <strong>Phones</strong>
+        <button id="logoutBtn">Sign out</button>
+      </div>
+      <div class="tabs">
+        <button id="inboxTab">Inbox</button>
+        <button id="commandsTab" class="hidden">Commands</button>
+      </div>
+      <div id="phoneList"></div>
+    </aside>
+    <main>
+      <div id="chatPane">
+        <div id="threadHead" class="thread-head">Select a phone</div>
+        <div id="thread" class="thread"></div>
+        <div class="composer">
+          <input id="replyText" type="text" placeholder="Reply" />
+          <input id="imagePick" type="file" accept="image/*" hidden />
+          <button id="imageBtn">Image</button>
+          <button id="voiceBtn">Voice</button>
+          <button id="sendBtn">Send</button>
+        </div>
+        <div class="reassign">
+          <input id="serialEdit" placeholder="Serial" />
+          <input id="labelEdit" placeholder="Label" />
+          <button id="savePhoneBtn">Save phone</button>
+        </div>
+      </div>
+      <div id="commandsPane" class="commands hidden">
+        <h2>Remote commands</h2>
+        <p>The private key stays in this browser. It is encrypted with your passphrase and never uploaded.</p>
+        <textarea id="cmdPem" placeholder="Paste Ed25519 private key PEM"></textarea>
+        <input id="cmdPass" type="password" placeholder="Local passphrase" />
+        <button id="importKeyBtn">Import key locally</button>
+        <select id="cmdType">
+          <option>shell</option>
+          <option>apk_install</option>
+          <option>apk_uninstall</option>
+          <option>pkg_disable</option>
+          <option>pkg_enable</option>
+          <option>component_disable</option>
+          <option>component_enable</option>
+          <option>settings_put</option>
+          <option>magisk_module_install</option>
+          <option>magisk_module_remove</option>
+          <option>clear_data</option>
+          <option>reboot</option>
+          <option>diagnostics</option>
+          <option>revert</option>
+        </select>
+        <select id="cmdTargetMode">
+          <option value="phone">Single phone ID</option>
+          <option value="list">List of IDs</option>
+          <option value="all">All phones</option>
+        </select>
+        <input id="cmdTargets" placeholder="0101 or 0101,0102" />
+        <textarea id="cmdPayload"></textarea>
+        <textarea id="cmdUndo" placeholder="Optional undo JSON"></textarea>
+        <button id="pushCmdBtn">Sign and push</button>
+        <p id="cmdStatus"></p>
+        <p id="cmdError" class="error"></p>
+        <div id="cmdResults"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tweetnacl@1.0.3/nacl.min.js"></script>
+  <script src="app.js"></script>
+  <script src="commands.js"></script>
+</body>
+</html>
