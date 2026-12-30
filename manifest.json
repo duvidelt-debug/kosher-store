@@ -1,8 +1,8 @@
 {
-  "storeVersionCode": 11,
-  "storeVersionName": "1.6.2",
-  "storeApkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/releases/KosherStore-1.6.2-11.apk?v=11",
-  "sha256": "bc520cfe6ff49b9cab8f2061e5997710b7fa3a04c88793375698cd403c7b4b17",
+  "storeVersionCode": 12,
+  "storeVersionName": "1.6.3",
+  "storeApkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/releases/KosherStore-1.6.3-12.apk?v=12",
+  "sha256": "8dc264e72430e42eff746f573a7990a6246ed2965861bfa4dc7900da1e1b7c54",
   "enforcementEnabled": true,
   "protectedPackages": [
     "app.kosherstore",
@@ -68,6 +68,16 @@
       "packageName": "com.google.android.gm",
       "displayName": "Gmail",
       "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.gm.png"
+    },
+    {
+      "packageName": "org.fieldchat.mobile.dt7s2m",
+      "displayName": "WhatFieldChat",
+      "apkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/apps/org.fieldchat.mobile.dt7s2m/WhatFieldChat-1.1.0.apk",
+      "sha256": "95db0976a81e7a627870107f8fad75a1775a196a0aed4975e49fdc720ca555c1",
+      "signerSha256": "ad7ece96f4e5dba5504efbc6e7f343bcb6ee2a6cdefbd033e3ac6396f08eb791",
+      "pinnedVersion": "1.1.0",
+      "pinnedVersionCode": 3,
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/org.fieldchat.mobile.dt7s2m.png"
     }
   ]
 }
