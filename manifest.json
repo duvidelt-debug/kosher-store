@@ -78,6 +78,21 @@
       "pinnedVersion": "1.1.0",
       "pinnedVersionCode": 3,
       "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/org.fieldchat.mobile.dt7s2m.png"
+    },
+    {
+      "packageName": "com.speakink.keyboard.playstore",
+      "displayName": "Speakink",
+      "apkUrls": [
+        "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/apps/com.speakink.keyboard.playstore/Speakink-1.0.3-playstore.apk",
+        "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/apps/com.speakink.keyboard.playstore/config.arm64_v8a.apk",
+        "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/apps/com.speakink.keyboard.playstore/config.en.apk",
+        "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/apps/com.speakink.keyboard.playstore/config.xxxhdpi.apk"
+      ],
+      "sha256": "643a688665e484ef7ca98aa81001f904ff83ed4fd1f4aa9dd7b66fb94ed80323",
+      "signerSha256": "8a6717e025afc98399ee7b80ca849168be4a70d363672ebfb8493268b2bf7492",
+      "pinnedVersion": "1.0.3-playstore",
+      "pinnedVersionCode": 4,
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.speakink.keyboard.playstore.png"
     }
   ]
 }
