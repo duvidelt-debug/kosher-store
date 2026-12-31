@@ -72,13 +72,13 @@
     {
       "packageName": "org.fieldchat.mobile.dt7s2m",
       "displayName": "WhatFieldChat",
-      "apkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/apps/org.fieldchat.mobile.dt7s2m/WhatFieldChat-1.4.0.apk?v=7",
-      "sha256": "91e57ef0b0dd582a30663f18318ad6febbb788297af3852d8599c08a2a14f96f",
+      "apkUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/apps/org.fieldchat.mobile.dt7s2m/WhatFieldChat-1.4.1.apk?v=8",
+      "sha256": "d461a2030a49f3434416d81c4d37fe254f96905aa32f163ab2eba12427b02cff",
       "signerSha256": "ad7ece96f4e5dba5504efbc6e7f343bcb6ee2a6cdefbd033e3ac6396f08eb791",
-      "pinnedVersion": "1.4.0",
-      "pinnedVersionCode": 7,
+      "pinnedVersion": "1.4.1",
+      "pinnedVersionCode": 8,
       "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/org.fieldchat.mobile.dt7s2m.png",
-      "size": 23607115
+      "size": 23639883
     },
     {
       "packageName": "com.speakink.keyboard.playstore",
