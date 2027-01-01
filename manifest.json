@@ -94,6 +94,17 @@
       "pinnedVersion": "1.0.3-playstore",
       "pinnedVersionCode": 4,
       "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.speakink.keyboard.playstore.png"
+    },
+    {
+      "packageName": "com.google.android.apps.maps",
+      "displayName": "Google Maps",
+      "apkUrl": "https://github.com/duvidelt-debug/kosher-store/releases/download/maps-26.50.01/GoogleMaps-26.50.01.1037654286.apk?v=1068929364",
+      "sha256": "c3b5f457dc353302f6e79eac87da2f773d0709f8fec763e85b8fc1b292087843",
+      "signerSha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
+      "pinnedVersion": "26.50.01.1037654286",
+      "pinnedVersionCode": 1068929364,
+      "size": 310903361,
+      "iconUrl": "https://raw.githubusercontent.com/duvidelt-debug/kosher-store/main/icons/com.google.android.apps.maps.png"
     }
   ]
 }
